@@ -12,4 +12,4 @@ P.S. Learn graph and information theories, too.
 
 P.P.S. And then there's the scientists that discovered the physics, logic and maths that created our profession. Of all genders, races, beliefs and orientations. Overcoming hatred and fear in an attempt to understand, and thus make the world better. We are but a speck of dust in this universe, but together, we are the only known civilization in it, and that is our common responsibility.
 
-P.P.P.S. just use an AI agent.
+P.P.P.S. or just use an AI agent.
